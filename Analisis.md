@@ -16,56 +16,56 @@
 
 ```json
 {
-  consecutivo:     'int(11)', //beforeId
-  nom_sucursal:    'varchar(50)', 
-  estado:          'varchar(30)', //address 
-  ciudad_municipio:'varchar(50)', //address
-  domicilio:       'varchar(170)' //address
+  consecutivo:     'beforeId',
+  nom_sucursal:    '', 
+  estado:          'address part', 
+  ciudad_municipio:'address part', 
+  domicilio:       'address part'
 }
 ```
 
 #### 2. Mapping plan to cat_oxxo
 {
- concatenado:      'varchar(11)', //beforeId
- cr_plaza:         'varchar(5)',
- nombre_plaza:     'varchar(40)',
- cr_tienda:        'varchar(5)',
- nombretienda:     'varchar(40)',
- empresa_pertenece:'varchar(50)',
- num_contrato:     'int(11)',
- calle:            'varchar(70)',//address
- numero:           'varchar(30)',//address
- entre_calles:     'varchar(60)',
- codigo:           'int(11)',    //address
- franja_front:     'char(1)',
- colonia:          'varchar(60)',//address
- minicipio_dele:   'varchar(50)',//address
- ciudad:           'varchar(60)',//address
- estado:           'varchar(60)',//address
- codigo_area:      'int(11)',
- telefono:         'varchar(10)',
- op_con_venta:     'varchar(12)',
- latitud:          'double(12)',//lat
- longitud:         'double(12)',//lng
- dolares:          'varchar(7)',
- segmento:         'varchar(40)',
- fecha_apertura:   'date'  
+ concatenado:      'beforeId',
+ cr_plaza:         '',
+ nombre_plaza:     '',
+ cr_tienda:        '',
+ nombretienda:     '',
+ empresa_pertenece:'',
+ num_contrato:     '',
+ calle:            'address part',
+ numero:           'address part',
+ entre_calles:     '',
+ codigo:           'address part',
+ franja_front:     '',
+ colonia:          'address part',
+ minicipio_dele:   'address part',
+ ciudad:           'address part',
+ estado:           'address part',
+ codigo_area:      '',
+ telefono:         '',
+ op_con_venta:     '',
+ latitud:          'lat',
+ longitud:         'lng',
+ dolares:          '',
+ segmento:         '',
+ fecha_apertura:   ''
 }
 
 #### 3. Mapping plan to cat_sanborns
 
 ```json
  {
-  no_sucursal:        'int(11)',//beforeId
-  nom_sucursal:       'varchar(20)',
-  calle_y_numero:     'varchar(80)',//address
-  colonia:            'varchar(30)',//address
-  delegacion:         'varchar(30)',//address
-  localidad_municipio:'varchar(60)',//address
-  estado:             'varchar(15)',//address
-  cp:                 'int(11)',    //address
-  responsable:        'varchar(50)',
-  telefono:           'varchar(40)',
+  no_sucursal:        'beforeId',
+  nom_sucursal:       '',
+  calle_y_numero:     'address part',
+  colonia:            'address part',
+  delegacion:         'address part',
+  localidad_municipio:'address part',
+  estado:             'address part',
+  cp:                 'address part',  
+  responsable:        '',
+  telefono:           '',
 }
 ```
 
@@ -73,16 +73,15 @@
 
 ```json
 {
-  no_tienda:'int(11)',//beforeId
-  nombre:   'varchar(40)',
-  plaza:    'varchar(80)',
-  direccion:'varchar(70)', //address
-  telefono: 'varchar(30)', 
+  no_tienda:'beforeId',
+  nombre:   '',
+  plaza:    '',
+  direccion:'address',
+  telefono: ''
 }
 ```
 
 ### 4. Mapping plan to cat_telcel
-
 ```json
 {
   id_corresponsal:'int(11)', //beforeId
@@ -90,14 +89,14 @@
   x:              'int(11)',
   xx:             'varchar(6)',
   nombre_cac:     'varchar(50)',
-  estado:         'varchar(20)',  //address
-  ciudad:         'varchar(40)',  //address
-  delegacion:     'varchar(20)',  //address
-  colonia:        'varchar(60)',  //address
-  calle:          'varchar(70)',  //address
-  numero:         'varchar(65)',  //address
-  cp:             'int(11)',      //address
-  municipio:      'varchar(40)',  //address
+  estado:         'address', 
+  ciudad:         'address', 
+  delegacion:     'address', 
+  colonia:        'address', 
+  calle:          'address', 
+  numero:         'address', 
+  cp:             'address',     
+  municipio:      'address', 
   horario:        'varchar(65)',
 }
 ```
