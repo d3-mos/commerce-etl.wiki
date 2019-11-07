@@ -25,6 +25,7 @@
 ```
 
 #### 2. Mapping plan to cat_oxxo
+```json
 {
   "concatenado":      "beforeId",
   "cr_plaza":         "",
@@ -51,6 +52,7 @@
   "segmento":         "",
   "fecha_apertura":   ""
 }
+```
 
 #### 3. Mapping plan to cat_sanborns
 
