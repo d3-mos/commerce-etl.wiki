@@ -71,7 +71,7 @@
 }
 ```
 
-#### 3. Mapping plan to cat_sears
+#### 4. Mapping plan to cat_sears
 
 ```json
 {
@@ -83,7 +83,7 @@
 }
 ```
 
-### 4. Mapping plan to cat_telcel
+### 5. Mapping plan to cat_telcel
 ```json
 {
   "id_corresponsal":"beforeId",
