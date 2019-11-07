@@ -16,56 +16,56 @@
 
 ```json
 {
-  consecutivo:     'beforeId',
-  nom_sucursal:    '', 
-  estado:          'address part', 
-  ciudad_municipio:'address part', 
-  domicilio:       'address part'
+  "consecutivo":     "beforeId",
+  "nom_sucursal":    "", 
+  "estado":          "address part", 
+  "ciudad_municipio":"address part", 
+  "domicilio":       "address part"
 }
 ```
 
 #### 2. Mapping plan to cat_oxxo
 {
- concatenado:      'beforeId',
- cr_plaza:         '',
- nombre_plaza:     '',
- cr_tienda:        '',
- nombretienda:     '',
- empresa_pertenece:'',
- num_contrato:     '',
- calle:            'address part',
- numero:           'address part',
- entre_calles:     '',
- codigo:           'address part',
- franja_front:     '',
- colonia:          'address part',
- minicipio_dele:   'address part',
- ciudad:           'address part',
- estado:           'address part',
- codigo_area:      '',
- telefono:         '',
- op_con_venta:     '',
- latitud:          'lat',
- longitud:         'lng',
- dolares:          '',
- segmento:         '',
- fecha_apertura:   ''
+  "concatenado":      "beforeId",
+  "cr_plaza":         "",
+  "nombre_plaza":     "",
+  "cr_tienda":        "",
+  "nombretienda":     "",
+  "empresa_pertenece":"",
+  "num_contrato":     "",
+  "calle":            "address part",
+  "numero":           "address part",
+  "entre_calles":     "",
+  "codigo":           "address part",
+  "franja_front":     "",
+  "colonia":          "address part",
+  "minicipio_dele":   "address part",
+  "ciudad":           "address part",
+  "estado":           "address part",
+  "codigo_area":      "",
+  "telefono":         "",
+  "op_con_venta":     "",
+  "latitud":          "lat",
+  "longitud":         "lng",
+  "dolares":          "",
+  "segmento":         "",
+  "fecha_apertura":   ""
 }
 
 #### 3. Mapping plan to cat_sanborns
 
 ```json
  {
-  no_sucursal:        'beforeId',
-  nom_sucursal:       '',
-  calle_y_numero:     'address part',
-  colonia:            'address part',
-  delegacion:         'address part',
-  localidad_municipio:'address part',
-  estado:             'address part',
-  cp:                 'address part',  
-  responsable:        '',
-  telefono:           '',
+  "no_sucursal":        "beforeId",
+  "nom_sucursal":       "",
+  "calle_y_numero":     "address part",
+  "colonia":            "address part",
+  "delegacion":         "address part",
+  "localidad_municipio":"address part",
+  "estado":             "address part",
+  "cp":                 "address part",  
+  "responsable":        "",
+  "telefono":           ""
 }
 ```
 
@@ -73,30 +73,30 @@
 
 ```json
 {
-  no_tienda:'beforeId',
-  nombre:   '',
-  plaza:    '',
-  direccion:'address',
-  telefono: ''
+  "no_tienda":"beforeId",
+  "nombre":   "",
+  "plaza":    "",
+  "direccion":"address",
+  "telefono": ""
 }
 ```
 
 ### 4. Mapping plan to cat_telcel
 ```json
 {
-  id_corresponsal:'int(11)', //beforeId
-  region:         'int(11)',
-  x:              'int(11)',
-  xx:             'varchar(6)',
-  nombre_cac:     'varchar(50)',
-  estado:         'address', 
-  ciudad:         'address', 
-  delegacion:     'address', 
-  colonia:        'address', 
-  calle:          'address', 
-  numero:         'address', 
-  cp:             'address',     
-  municipio:      'address', 
-  horario:        'varchar(65)',
+  "id_corresponsal":"beforeId",
+  "region":         "",
+  "x":              "",
+  "xx":             "",
+  "nombre_cac":     "",
+  "estado":         "address", 
+  "ciudad":         "address", 
+  "delegacion":     "address", 
+  "colonia":        "address", 
+  "calle":          "address", 
+  "numero":         "address", 
+  "cp":             "address",     
+  "municipio":      "address", 
+  "horario":        ""
 }
 ```
